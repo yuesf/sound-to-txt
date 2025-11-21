@@ -1,0 +1,32 @@
+# 音频处理
+soundcard==0.4.2
+numpy==1.24.3
+scipy==1.11.4
+
+# 语音识别（使用 ModelScope 社区模型，不使用 Hugging Face）
+funasr>=1.0.0
+torch==2.1.0
+torchaudio==2.1.0
+
+# ModelScope (可选，用于国内镜像下载)
+modelscope>=1.11.0
+
+# 翻译模型 - 稳定版本组合
+transformers==4.40.0
+accelerate==0.30.0
+sentencepiece==0.1.99
+protobuf==3.20.3
+datasets==2.19.0
+pyarrow==14.0.2
+
+# 音频处理工具
+pydub==0.25.1
+
+# 工具库
+python-dotenv==1.0.0
+
+# 音频处理工具
+pydub==0.25.1
+
+# 工具库
+python-dotenv==1.0.0
